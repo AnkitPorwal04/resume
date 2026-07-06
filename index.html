@@ -1,16 +1,76 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Resume</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ankit Porwal — Résumé</title>
+  <meta name="description" content="Interactive résumé of Ankit Porwal — engineer in ML, Data Science & Web Development." />
+  <meta name="color-scheme" content="dark" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
 </head>
 <body>
-    <center>
-    <h1>My Resume</h1>
-        <object data="Resume.docx" width="800px" height="800px"> 
-        </object>
-    </center>
+  <div class="bg" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <main class="container">
+    <header class="hero reveal">
+      <p class="eyebrow">Résumé</p>
+      <h1>Ankit&nbsp;Porwal</h1>
+      <p class="tagline">Engineer exploring <span class="hl">Machine Learning</span>, <span class="hl">Data Science</span> &amp; <span class="hl">Web Development</span> — always chasing new experiences and constant learning.</p>
+      <div class="contact">
+        <a class="chip" href="tel:+919950964336">+91 99509 64336</a>
+        <a class="chip" href="mailto:ankitporwal4403@gmail.com">ankitporwal4403@gmail.com</a>
+        <a class="chip" href="https://www.linkedin.com/in/ankitporwal04" target="_blank" rel="noopener">linkedin.com/in/ankitporwal04</a>
+        <a class="chip" href="https://github.com/AnkitPorwal04" target="_blank" rel="noopener">github.com/AnkitPorwal04</a>
+      </div>
+      <div class="actions">
+        <a class="btn primary" href="./Resume.docx" download>Download résumé</a>
+        <a class="btn ghost" href="https://ankitporwal04.github.io/github-stats-dashboard/" target="_blank" rel="noopener">GitHub dashboard →</a>
+      </div>
+    </header>
+
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">01</span> Experience</h2>
+      <div class="timeline" id="experience"></div>
+    </section>
+
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">02</span> Projects</h2>
+      <div class="cards" id="projects"></div>
+    </section>
+
+    <div class="two-col">
+      <section class="section reveal">
+        <h2 class="section-title"><span class="num">03</span> Education</h2>
+        <div class="stack" id="education"></div>
+      </section>
+      <section class="section reveal">
+        <h2 class="section-title"><span class="num">04</span> Certifications</h2>
+        <div class="stack" id="certs"></div>
+      </section>
+    </div>
+
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">05</span> Skills</h2>
+      <div class="skills" id="skills"></div>
+    </section>
+
+    <footer class="footer">
+      <span class="muted">© <span id="year"></span> Ankit Porwal</span>
+      <span class="muted">·</span>
+      <a class="muted" href="./Resume.docx" download>Download .docx</a>
+    </footer>
+  </main>
+
+  <a class="scroll-top" id="scrollTop" href="#" aria-label="Back to top">↑</a>
+
+  <script src="./app.js"></script>
 </body>
 </html>
