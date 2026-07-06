@@ -150,6 +150,18 @@ function setupScrollTop() {
   onScroll();
 }
 
+async function showSyncedDate() {
+  try {
+    const res = await fetch('./resume-meta.json', { cache: 'no-cache' });
+    if (!res.ok) return;
+    const { updatedAt } = await res.json();
+    if (!updatedAt) return;
+    const d = new Date(updatedAt).toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' });
+    $('synced').textContent = `PDF updated ${d}`;
+    $('synced-sep').hidden = false;
+  } catch {}
+}
+
 renderExperience();
 renderProjects();
 renderSkills();
@@ -157,4 +169,5 @@ renderAchievements();
 renderEducation();
 setupReveal();
 setupScrollTop();
+showSyncedDate();
 $('year').textContent = new Date().getFullYear();

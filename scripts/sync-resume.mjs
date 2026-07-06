@@ -54,4 +54,5 @@ if (sha(buf) === prev) {
   process.exit(0);
 }
 writeFileSync(OUT, buf);
+writeFileSync('resume-meta.json', JSON.stringify({ updatedAt: new Date().toISOString(), size: buf.length }, null, 2) + '\n');
 console.log(`Updated ${OUT} (${buf.length} bytes).`);
