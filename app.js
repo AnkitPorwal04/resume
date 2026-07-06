@@ -1,64 +1,62 @@
 const DATA = {
   experience: [
     {
-      role: 'Data Analysis Intern',
-      mode: 'Virtual',
-      org: 'Main Flow Services and Technologies',
-      date: 'Sep 2023 – Oct 2023',
+      role: 'Software Engineer',
+      mode: 'Full-time',
+      org: 'Ethara.ai (formerly Green Rider Technologies)',
+      location: 'Gurugram, India',
+      date: 'Dec 2024 – Present',
       points: [
-        'Completed four weekly data-analysis tasks on time, earning a Letter of Recommendation.',
-        'Worked across cleaning, visualization and modeling of real datasets.',
+        'Led a team building a reproducible, sandboxed evaluation platform for benchmarking frontier AI coding models on real GitHub issue resolution across 8+ programming languages.',
+        'Built the quality-assurance framework for the benchmark — automatically validating solutions, detecting data contamination, and ensuring reliable, production-ready results.',
+        'Designed evaluation pipelines and agentic coding workflows that execute, verify, and score model-generated solutions through automated testing and deterministic benchmarks.',
+        'Architected AI workflows that transform large codebase changes into structured technical plans, enabling high-quality code generation and autonomous task execution.',
+        'Developed and evaluated AI-powered developer tools — coding assistants, UI generation systems, and interactive inference workflows for enterprise LLM products.',
+        'Designed prompts and curated datasets for training and evaluating multimodal foundation models across code generation, image synthesis, and tool-augmented AI tasks.',
       ],
-      stack: ['Python', 'Pandas', 'Matplotlib', 'Seaborn', 'Scikit-Learn'],
-      link: 'https://github.com/AnkitPorwal04/data_analysis_intern',
-    },
-    {
-      role: 'Web Developer Intern',
-      mode: 'Virtual',
-      org: "Let's Grow More",
-      date: 'Aug 2023',
-      points: [
-        'Front-end intern building responsive UIs from provided tasks.',
-        'Received a Letter of Recommendation on completion.',
-      ],
-      stack: ['HTML', 'CSS', 'JavaScript', 'ReactJS'],
-      link: 'https://github.com/AnkitPorwal04/LGMVIP',
-    },
-    {
-      role: 'Java Development Intern',
-      mode: 'Virtual',
-      org: 'Oasis Infobyte',
-      date: 'Apr 2023',
-      points: [
-        'Delivered multiple Java tasks strengthening core programming and OOP.',
-        'Applied Java to small application-development problems.',
-      ],
-      stack: ['Java', 'OOP'],
-      link: 'https://github.com/AnkitPorwal04/OIBGRIP',
+      stack: ['LLM Evaluation', 'Agentic AI', 'Benchmark Engineering', 'QA Automation', 'Prompt & Data Curation'],
     },
   ],
   projects: [
-    { name: 'ImaginAI', desc: 'Prompt-driven image-generation platform with async inference and managed auth.', tags: ['AI', 'Image Gen'], link: 'https://github.com/AnkitPorwal04/ImaginAI' },
-    { name: 'Crypto Sprint', desc: 'Live crypto-exchange & coin-data explorer with market charts.', tags: ['React', 'API'], link: 'https://cryptosprint.vercel.app/' },
-    { name: 'Chat Monger', desc: 'Real-time online chatting web application.', tags: ['Web', 'Realtime'], link: 'https://chatmonger.vercel.app/' },
-  ],
-  education: [
-    { school: 'Parul University', detail: 'B.Tech — Computer Science (AI)', score: '8.93 / 10 CGPA', date: '2021 – Present' },
-    { school: "A'S Steward Morris School", detail: 'XII (CBSE) 85.6%  ·  X (CBSE) 88.8%', score: 'CBSE', date: '2013 – 2020' },
-  ],
-  certs: [
-    { name: 'Software Engineering — Elite Certificate', by: 'NPTEL', extra: 'Score 66%' },
-    { name: 'Machine Learning Specialization (3 courses)', by: 'DeepLearning.AI · Coursera', extra: '' },
+    {
+      name: 'Smart LLM Router',
+      desc: 'Intelligent routing that directs queries to the optimal model by complexity — with automated fallback, real-time monitoring, and provider-agnostic support, backed by a full test suite.',
+      tags: ['Python', 'FastAPI', 'React', 'TypeScript', 'Gemini API'],
+      link: 'https://github.com/AnkitPorwal04/smart-llm-router',
+    },
+    {
+      name: 'ImaginAI',
+      desc: 'Full-stack AI image-generation platform integrating Stable Diffusion & Hugging Face for prompt-driven synthesis, with scalable APIs, auth, and async inference.',
+      tags: ['React.js', 'Flask', 'Stable Diffusion', 'Hugging Face', 'Firebase'],
+      link: 'https://github.com/AnkitPorwal04/ImaginAI',
+    },
+    {
+      name: 'RAG App',
+      desc: 'Retrieval-augmented generation combining semantic search with LLM reasoning over custom documents — ingestion, vector indexing, retrieval pipelines and a chat UI.',
+      tags: ['Python', 'LangChain', 'FAISS', 'OpenAI', 'Streamlit'],
+      link: 'https://github.com/AnkitPorwal04/RAG_Project',
+    },
+    {
+      name: 'Self-Drive Guardian',
+      desc: 'Real-time driver-monitoring system using computer vision to detect drowsiness, on a low-latency YOLO-based inference pipeline.',
+      tags: ['Python', 'YOLO', 'OpenCV', 'TensorFlow'],
+      link: 'https://github.com/AnkitPorwal04/drowsy_driver',
+    },
   ],
   skills: [
-    { name: 'Python', level: 90 },
-    { name: 'Data Science / ML', level: 78 },
-    { name: 'JavaScript', level: 82 },
-    { name: 'ReactJS', level: 80 },
-    { name: 'HTML / CSS', level: 88 },
-    { name: 'Java', level: 72 },
-    { name: 'Communication', level: 85 },
-    { name: 'Leadership', level: 80 },
+    { group: 'Languages', items: ['Python', 'C++', 'Java', 'TypeScript'] },
+    { group: 'AI & ML', items: ['LLMs', 'Agentic AI', 'LLM Evaluation', 'Benchmark Engineering', 'Machine Learning', 'Deep Learning', 'Computer Vision', 'NLP'] },
+    { group: 'Frameworks', items: ['FastAPI', 'Flask', 'React.js', 'Next.js', 'LangChain', 'TensorFlow', 'PyTorch'] },
+    { group: 'Tools', items: ['Git', 'Docker', 'Linux', 'AWS', 'Firebase'] },
+    { group: 'Core Domains', items: ['AI Infrastructure', 'Agentic Systems', 'AI Benchmarking', 'Full-Stack AI Applications'] },
+  ],
+  achievements: [
+    { text: 'Published \u201CReal Reveal: Deepfake Video Detection using CNN and Feature Analysis\u201D in IJIRSET, 2025.' },
+    { text: 'Oracle Generative AI Certified Professional \u00B7 ML Specialization, DeepLearning.AI (Coursera) \u00B7 Software Engineering Elite Certificate, NPTEL.' },
+    { text: 'Solved 400+ algorithmic problems on LeetCode, strengthening data-structures & algorithms expertise.' },
+  ],
+  education: [
+    { school: 'Parul University', detail: 'B.Tech — Computer Science & Engineering (AI)', score: '8.99 / 10 CGPA', date: '2021 – 2025' },
   ],
 };
 
@@ -76,10 +74,9 @@ function renderExperience() {
           <h3>${esc(e.role)} <span class="mode">${esc(e.mode)}</span></h3>
           <span class="date mono">${esc(e.date)}</span>
         </div>
-        <p class="org">${esc(e.org)}</p>
+        <p class="org">${esc(e.org)} <span class="loc">· ${esc(e.location)}</span></p>
         <ul>${e.points.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>
         <div class="tags">${e.stack.map((s) => `<span class="tag">${esc(s)}</span>`).join('')}</div>
-        <a class="link" href="${e.link}" target="_blank" rel="noopener">View work →</a>
       </div>
     </article>`
     )
@@ -102,6 +99,24 @@ function renderProjects() {
     .join('');
 }
 
+function renderSkills() {
+  $('skills').innerHTML = DATA.skills
+    .map(
+      (g, i) => `
+    <div class="skill-group" style="--d:${i * 70}ms">
+      <span class="skill-label">${esc(g.group)}</span>
+      <div class="tags">${g.items.map((s) => `<span class="tag lg">${esc(s)}</span>`).join('')}</div>
+    </div>`
+    )
+    .join('');
+}
+
+function renderAchievements() {
+  $('achievements').innerHTML = DATA.achievements
+    .map((a) => `<div class="row-card"><div class="row-main"><p class="ach">${esc(a.text)}</p></div></div>`)
+    .join('');
+}
+
 function renderEducation() {
   $('education').innerHTML = DATA.education
     .map(
@@ -118,46 +133,6 @@ function renderEducation() {
     </div>`
     )
     .join('');
-}
-
-function renderCerts() {
-  $('certs').innerHTML = DATA.certs
-    .map(
-      (c) => `
-    <div class="row-card">
-      <div class="row-main">
-        <h3>${esc(c.name)}</h3>
-        <p>${esc(c.by)}</p>
-      </div>
-      ${c.extra ? `<span class="score">${esc(c.extra)}</span>` : ''}
-    </div>`
-    )
-    .join('');
-}
-
-function renderSkills() {
-  $('skills').innerHTML = DATA.skills
-    .map(
-      (s, i) => `
-    <div class="skill" style="--d:${i * 60}ms">
-      <div class="skill-head"><span>${esc(s.name)}</span><span class="mono pct">${s.level}%</span></div>
-      <div class="skill-bar"><span data-level="${s.level}"></span></div>
-    </div>`
-    )
-    .join('');
-}
-
-function animateSkills() {
-  const bars = document.querySelectorAll('.skill-bar > span');
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach((e) => {
-      if (e.isIntersecting) {
-        e.target.style.width = e.target.dataset.level + '%';
-        io.unobserve(e.target);
-      }
-    });
-  }, { threshold: 0.4 });
-  bars.forEach((b) => io.observe(b));
 }
 
 function setupReveal() {
@@ -177,10 +152,9 @@ function setupScrollTop() {
 
 renderExperience();
 renderProjects();
-renderEducation();
-renderCerts();
 renderSkills();
+renderAchievements();
+renderEducation();
 setupReveal();
-animateSkills();
 setupScrollTop();
 $('year').textContent = new Date().getFullYear();

@@ -96,11 +96,17 @@ a { color: inherit; }
 .row-side { text-align: right; display: flex; flex-direction: column; gap: 3px; flex-shrink: 0; }
 .score { color: var(--accent-2); font-weight: 700; font-size: 0.86rem; }
 
-.skills { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 30px; }
-.skill-head { display: flex; justify-content: space-between; font-size: 0.88rem; margin-bottom: 7px; }
-.skill-head .pct { color: var(--text-dim); font-size: 0.78rem; }
-.skill-bar { height: 8px; border-radius: 6px; background: rgba(255,255,255,0.06); overflow: hidden; }
-.skill-bar > span { display: block; height: 100%; width: 0; border-radius: 6px; background: linear-gradient(90deg, var(--accent), var(--accent-3)); transition: width 1s cubic-bezier(.2,.8,.2,1) var(--d, 0ms); }
+.role-line { color: var(--accent-2); font-weight: 600; font-size: 1rem; margin-bottom: 10px; }
+.chip.static { cursor: default; }
+.chip.static:hover { border-color: var(--border); color: var(--text-dim); transform: none; }
+.loc { color: var(--text-dim); font-weight: 400; }
+
+.skill-groups { display: flex; flex-direction: column; gap: 16px; }
+.skill-group { display: grid; grid-template-columns: 140px 1fr; gap: 16px; align-items: start; }
+.skill-label { color: var(--accent-2); font-weight: 700; font-size: 0.9rem; padding-top: 3px; }
+.tag.lg { font-size: 0.8rem; padding: 5px 12px; border: 1px solid var(--border); background: rgba(255,255,255,0.03); color: var(--text); }
+.tag.lg:hover { border-color: var(--accent); }
+.ach { color: var(--text-dim); font-size: 0.9rem; line-height: 1.55; }
 
 .footer { text-align: center; display: flex; gap: 10px; justify-content: center; padding-top: 8px; }
 .muted { color: var(--text-dim); font-size: 0.85rem; text-decoration: none; }
@@ -114,6 +120,6 @@ a { color: inherit; }
 
 @media (max-width: 720px) {
   .two-col { grid-template-columns: 1fr; gap: 40px; }
-  .skills { grid-template-columns: 1fr; }
+  .skill-group { grid-template-columns: 1fr; gap: 8px; }
 }
 @media (prefers-reduced-motion: reduce) { *, .orb { animation: none !important; } .reveal { opacity: 1; transform: none; } }
