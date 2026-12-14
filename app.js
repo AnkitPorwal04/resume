@@ -31,9 +31,9 @@ const DATA = {
       link: 'https://github.com/AnkitPorwal04/ImaginAI',
     },
     {
-      name: 'RAG App',
-      desc: 'Retrieval-augmented generation combining semantic search with LLM reasoning over custom documents — ingestion, vector indexing, retrieval pipelines and a chat UI.',
-      tags: ['Python', 'LangChain', 'FAISS', 'OpenAI', 'Streamlit'],
+      name: 'ContextIQ · Retrieval-Augmented AI Assistant',
+      desc: 'Built a Streamlit assistant that indexes webpage content with Ollama embeddings and FAISS, then uses Groq to answer questions and show the retrieved passages.',
+      tags: ['Python', 'LangChain', 'Ollama', 'FAISS', 'Groq', 'Streamlit'],
       link: 'https://github.com/AnkitPorwal04/RAG_Project',
     },
     {
