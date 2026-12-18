@@ -20,7 +20,7 @@ const DATA = {
   projects: [
     {
       name: 'Smart LLM Router',
-      desc: 'Intelligent routing that directs queries to the optimal model by complexity — with automated fallback, real-time monitoring, and provider-agnostic support, backed by a full test suite.',
+      desc: 'Built a 7-signal classifier that uses request length, code patterns, and other heuristics to score query complexity and select a model tier. Implemented fallback to a stronger model and a dashboard for estimated cost, latency, and token usage.',
       tags: ['Python', 'FastAPI', 'React', 'TypeScript', 'Gemini API'],
       link: 'https://github.com/AnkitPorwal04/smart-llm-router',
     },
@@ -48,12 +48,13 @@ const DATA = {
     { group: 'AI & ML', items: ['LLMs', 'Agentic AI', 'LLM Evaluation', 'Benchmark Engineering', 'Machine Learning', 'Deep Learning', 'Computer Vision', 'NLP'] },
     { group: 'Frameworks', items: ['FastAPI', 'Flask', 'React.js', 'Next.js', 'LangChain', 'TensorFlow', 'PyTorch'] },
     { group: 'Tools', items: ['Git', 'Docker', 'Linux', 'AWS', 'Firebase'] },
-    { group: 'Core Domains', items: ['AI Infrastructure', 'Agentic Systems', 'AI Benchmarking', 'Full-Stack AI Applications'] },
   ],
   achievements: [
+    { text: 'Co-authored “Optimizing Large Language Model Training: Techniques, Challenges, and Efficiency Improvements” in IJIRSET, 2025.', link: 'https://doi.org/10.15680/IJIRSET.2025.1403097', linkLabel: 'DOI: 10.15680/IJIRSET.2025.1403097' },
     { text: 'Published \u201CReal Reveal: Deepfake Video Detection using CNN and Feature Analysis\u201D in IJIRSET, 2025.' },
-    { text: 'Oracle Generative AI Certified Professional \u00B7 ML Specialization, DeepLearning.AI (Coursera) \u00B7 Software Engineering Elite Certificate, NPTEL.' },
-    { text: 'Solved 400+ algorithmic problems on LeetCode, strengthening data-structures & algorithms expertise.' },
+    { text: 'Passed Oracle’s 2024 OCI Generative AI Professional exam.' },
+    { text: 'Machine Learning Specialization, DeepLearning.AI; Software Engineering Elite Certificate, NPTEL.' },
+    { text: 'Solved 400+ problems on LeetCode.' },
   ],
   education: [
     { school: 'Parul University', detail: 'B.Tech — Computer Science & Engineering (AI)', score: '8.99 / 10 CGPA', date: '2021 – 2025' },
@@ -113,7 +114,7 @@ function renderSkills() {
 
 function renderAchievements() {
   $('achievements').innerHTML = DATA.achievements
-    .map((a) => `<div class="row-card"><div class="row-main"><p class="ach">${esc(a.text)}</p></div></div>`)
+    .map((a) => `<div class="row-card"><div class="row-main"><p class="ach">${esc(a.text)}${a.link ? ` <a href="${esc(a.link)}" target="_blank" rel="noopener">${esc(a.linkLabel)}</a>` : ''}</p></div></div>`)
     .join('');
 }
 
